@@ -1,0 +1,14 @@
+id: 2026-12-06-agent-skills-140k-stars
+created: '2026-12-07'
+claim: addyosmani/agent-skills will have at least 140,000 GitHub stars by 28 February
+  2027.
+resolution_criteria: Resolves yes if the GitHub REST API reports stargazers_count
+  of 140,000 or more for addyosmani/agent-skills on or before 28 February 2027.
+resolve_by: '2027-02-28'
+probability: 0.62
+category: open-source
+evidence:
+- https://github.com/addyosmani/agent-skills
+baseline: null
+updates: []
+resolution: null
