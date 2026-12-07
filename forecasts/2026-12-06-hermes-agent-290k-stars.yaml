@@ -1,0 +1,14 @@
+id: 2026-12-06-hermes-agent-290k-stars
+created: '2026-12-07'
+claim: NousResearch/hermes-agent will have at least 290,000 GitHub stars by 28 February
+  2027.
+resolution_criteria: Resolves yes if the GitHub REST API reports stargazers_count
+  of 290,000 or more for NousResearch/hermes-agent on or before 28 February 2027.
+resolve_by: '2027-02-28'
+probability: 0.6
+category: agents
+evidence:
+- https://github.com/NousResearch/hermes-agent
+baseline: null
+updates: []
+resolution: null
